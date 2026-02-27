@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZCITC_CIT_DB_TABLE111'
+@MappingRole: true
+define role ZCITC_CIT_DB_TABLE111 {
+  grant select on ZCITC_CIT_DB_TABLE111
+  where INHERITING CONDITIONS FROM ENTITY ZCITR_CIT_DB_TABLE111 REPLACING { ROOT WITH _BaseEntity };
+}

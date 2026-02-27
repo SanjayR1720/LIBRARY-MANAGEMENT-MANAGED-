@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZCITR_CIT_DB_TABLE111'
+@MappingRole: true
+define role ZCITR_CIT_DB_TABLE111 {
+  grant select on ZCITR_CIT_DB_TABLE111
+  where TRUE;
+}

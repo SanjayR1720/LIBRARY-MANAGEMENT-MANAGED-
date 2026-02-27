@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZCITC_CIT_DB_TABLE111'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZCITC_CIT_DB_TABLE111'
+  }
+}
+define service ZCITUI_CIT_DB_TABLE_O4111 provider contracts odata_v4_ui {
+  expose ZCITC_CIT_DB_TABLE111;
+}
